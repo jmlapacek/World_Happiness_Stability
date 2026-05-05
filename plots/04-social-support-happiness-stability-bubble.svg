@@ -1,0 +1,464 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="Influence of Social Support on Happiness Index Stability.">
+  <rect width="1000" height="700" fill="#FFFBEA"/>
+  <g transform="translate(78,88)">
+  <text x="0" y="-56" text-anchor="start" fill="#262626" font-size="22" font-weight="750" font-family="Inter, Arial, sans-serif" >Influence of Social Support on</text>
+  <text x="0" y="-30" text-anchor="start" fill="#262626" font-size="22" font-weight="750" font-family="Inter, Arial, sans-serif" >Happiness Index Stability</text>
+  <line x1="0" x2="738" y1="526" y2="526" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="438.33333333333337" y2="438.33333333333337" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="350.6666666666667" y2="350.6666666666667" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="263" y2="263" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="175.33333333333337" y2="175.33333333333337" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="87.66666666666663" y2="87.66666666666663" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="0" y2="0" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+  <line x1="0" x2="738" y1="526" y2="526" stroke="#D0D0D0"/>
+  <line x1="0" x2="0" y1="0" y2="526" stroke="#D0D0D0"/>
+  <circle cx="687.16" cy="130.50" r="21.32" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Switzerland Social Support: 1.417, Happiness Score: 7.511, Stability: 79/100</title>
+</circle>
+<circle cx="733.58" cy="130.54" r="24.22" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Iceland Social Support: 1.493, Happiness Score: 7.511, Stability: 92/100</title>
+</circle>
+<circle cx="705.83" cy="127.47" r="23.34" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Denmark Social Support: 1.448, Happiness Score: 7.546, Stability: 88/100</title>
+</circle>
+<circle cx="695.61" cy="127.91" r="22.74" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Norway Social Support: 1.431, Happiness Score: 7.541, Stability: 85/100</title>
+</circle>
+<circle cx="668.76" cy="144.60" r="18.11" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Canada Social Support: 1.387, Happiness Score: 7.351, Stability: 64/100</title>
+</circle>
+<circle cx="697.67" cy="128.19" r="10.10" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Finland Social Support: 1.434, Happiness Score: 7.538, Stability: 28/100</title>
+</circle>
+<circle cx="645.53" cy="139.86" r="18.62" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Netherlands Social Support: 1.350, Happiness Score: 7.405, Stability: 66/100</title>
+</circle>
+<circle cx="657.17" cy="147.35" r="23.13" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Sweden Social Support: 1.369, Happiness Score: 7.319, Stability: 87/100</title>
+</circle>
+<circle cx="700.93" cy="147.89" r="25.93" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>New Zealand Social Support: 1.440, Happiness Score: 7.313, Stability: 100/100</title>
+</circle>
+<circle cx="682.04" cy="151.12" r="23.73" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Australia Social Support: 1.409, Happiness Score: 7.276, Stability: 90/100</title>
+</circle>
+<circle cx="628.48" cy="162.87" r="8.89" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Israel Social Support: 1.322, Happiness Score: 7.142, Stability: 22/100</title>
+</circle>
+<circle cx="624.32" cy="164.27" r="17.36" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Costa Rica Social Support: 1.315, Happiness Score: 7.126, Stability: 61/100</title>
+</circle>
+<circle cx="654.34" cy="162.88" r="14.55" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Austria Social Support: 1.364, Happiness Score: 7.142, Stability: 48/100</title>
+</circle>
+<circle cx="481.54" cy="199.42" r="7.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mexico Social Support: 1.083, Happiness Score: 6.725, Stability: 14/100</title>
+</circle>
+<circle cx="632.57" cy="175.44" r="12.78" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>United States Social Support: 1.329, Happiness Score: 6.999, Stability: 40/100</title>
+</circle>
+<circle cx="629.34" cy="205.33" r="6.60" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Brazil Social Support: 1.323, Happiness Score: 6.658, Stability: 12/100</title>
+</circle>
+<circle cx="641.59" cy="180.94" r="14.44" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Luxembourg Social Support: 1.343, Happiness Score: 6.936, Stability: 47/100</title>
+</circle>
+<circle cx="704.21" cy="178.45" r="21.42" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ireland Social Support: 1.445, Happiness Score: 6.964, Stability: 79/100</title>
+</circle>
+<circle cx="650.36" cy="182.22" r="26.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Belgium Social Support: 1.357, Happiness Score: 6.921, Stability: 100/100</title>
+</circle>
+<circle cx="473.46" cy="197.76" r="11.36" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>United Arab Emirates Social Support: 1.070, Happiness Score: 6.744, Stability: 33/100</title>
+</circle>
+<circle cx="656.78" cy="183.22" r="8.41" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>United Kingdom Social Support: 1.368, Happiness Score: 6.910, Stability: 20/100</title>
+</circle>
+<circle cx="629.31" cy="304.08" r="4.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Venezuela Social Support: 1.323, Happiness Score: 5.531, Stability: 0/100</title>
+</circle>
+<circle cx="572.61" cy="215.41" r="7.76" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Singapore Social Support: 1.231, Happiness Score: 6.543, Stability: 17/100</title>
+</circle>
+<circle cx="607.72" cy="215.84" r="8.74" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Panama Social Support: 1.288, Happiness Score: 6.538, Stability: 22/100</title>
+</circle>
+<circle cx="651.61" cy="181.56" r="13.59" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Germany Social Support: 1.360, Happiness Score: 6.929, Stability: 44/100</title>
+</circle>
+<circle cx="555.27" cy="211.33" r="12.15" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Chile Social Support: 1.203, Happiness Score: 6.589, Stability: 37/100</title>
+</circle>
+<circle cx="534.87" cy="226.02" r="13.22" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Qatar Social Support: 1.170, Happiness Score: 6.422, Stability: 42/100</title>
+</circle>
+<circle cx="626.22" cy="217.83" r="17.75" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>France Social Support: 1.318, Happiness Score: 6.515, Stability: 62/100</title>
+</circle>
+<circle cx="634.04" cy="222.73" r="7.87" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Argentina Social Support: 1.331, Happiness Score: 6.459, Stability: 18/100</title>
+</circle>
+<circle cx="630.28" cy="205.61" r="11.39" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Czech Republic Social Support: 1.325, Happiness Score: 6.655, Stability: 34/100</title>
+</circle>
+<circle cx="624.42" cy="225.20" r="13.92" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Uruguay Social Support: 1.315, Happiness Score: 6.431, Stability: 45/100</title>
+</circle>
+<circle cx="616.61" cy="233.19" r="10.40" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Colombia Social Support: 1.303, Happiness Score: 6.340, Stability: 29/100</title>
+</circle>
+<circle cx="622.58" cy="237.87" r="7.96" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Thailand Social Support: 1.312, Happiness Score: 6.287, Stability: 18/100</title>
+</circle>
+<circle cx="542.05" cy="230.04" r="25.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Saudi Arabia Social Support: 1.181, Happiness Score: 6.376, Stability: 95/100</title>
+</circle>
+<circle cx="676.17" cy="232.19" r="22.89" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Spain Social Support: 1.399, Happiness Score: 6.351, Stability: 86/100</title>
+</circle>
+<circle cx="668.41" cy="216.19" r="10.05" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Malta Social Support: 1.387, Happiness Score: 6.534, Stability: 27/100</title>
+</circle>
+<circle cx="544.06" cy="249.97" r="12.58" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kuwait Social Support: 1.185, Happiness Score: 6.149, Stability: 39/100</title>
+</circle>
+<circle cx="490.76" cy="252.11" r="14.15" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>El Salvador Social Support: 1.098, Happiness Score: 6.124, Stability: 46/100</title>
+</circle>
+<circle cx="517.50" cy="232.86" r="11.32" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Guatemala Social Support: 1.141, Happiness Score: 6.344, Stability: 33/100</title>
+</circle>
+<circle cx="697.47" cy="258.95" r="15.05" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Uzbekistan Social Support: 1.434, Happiness Score: 6.046, Stability: 50/100</title>
+</circle>
+<circle cx="664.04" cy="253.50" r="15.68" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Slovakia Social Support: 1.380, Happiness Score: 6.108, Stability: 53/100</title>
+</circle>
+<circle cx="631.60" cy="269.50" r="22.54" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Japan Social Support: 1.327, Happiness Score: 5.926, Stability: 84/100</title>
+</circle>
+<circle cx="458.91" cy="273.05" r="18.40" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>South Korea Social Support: 1.046, Happiness Score: 5.885, Stability: 65/100</title>
+</circle>
+<circle cx="527.29" cy="263.70" r="24.85" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ecuador Social Support: 1.157, Happiness Score: 5.992, Stability: 95/100</title>
+</circle>
+<circle cx="580.23" cy="253.02" r="13.44" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bahrain Social Support: 1.243, Happiness Score: 6.114, Stability: 43/100</title>
+</circle>
+<circle cx="636.32" cy="261.04" r="12.60" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Italy Social Support: 1.335, Happiness Score: 6.022, Stability: 39/100</title>
+</circle>
+<circle cx="489.03" cy="279.38" r="19.75" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bolivia Social Support: 1.095, Happiness Score: 5.813, Stability: 72/100</title>
+</circle>
+<circle cx="519.97" cy="284.16" r="9.80" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Moldova Social Support: 1.145, Happiness Score: 5.759, Stability: 26/100</title>
+</circle>
+<circle cx="666.68" cy="292.23" r="10.19" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Paraguay Social Support: 1.384, Happiness Score: 5.667, Stability: 28/100</title>
+</circle>
+<circle cx="613.30" cy="277.17" r="20.01" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kazakhstan Social Support: 1.297, Happiness Score: 5.838, Stability: 73/100</title>
+</circle>
+<circle cx="653.31" cy="272.82" r="10.49" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Slovenia Social Support: 1.362, Happiness Score: 5.888, Stability: 29/100</title>
+</circle>
+<circle cx="656.46" cy="269.15" r="11.27" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Lithuania Social Support: 1.367, Happiness Score: 5.930, Stability: 33/100</title>
+</circle>
+<circle cx="549.60" cy="260.60" r="11.88" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Nicaragua Social Support: 1.194, Happiness Score: 6.027, Stability: 36/100</title>
+</circle>
+<circle cx="495.56" cy="286.81" r="18.38" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Peru Social Support: 1.106, Happiness Score: 5.728, Stability: 65/100</title>
+</circle>
+<circle cx="638.46" cy="298.24" r="8.35" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Belarus Social Support: 1.338, Happiness Score: 5.598, Stability: 20/100</title>
+</circle>
+<circle cx="634.44" cy="264.68" r="9.55" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Poland Social Support: 1.332, Happiness Score: 5.981, Stability: 25/100</title>
+</circle>
+<circle cx="512.19" cy="271.42" r="5.92" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Malaysia Social Support: 1.133, Happiness Score: 5.904, Stability: 9/100</title>
+</circle>
+<circle cx="405.82" cy="310.46" r="9.07" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Croatia Social Support: 0.960, Happiness Score: 5.459, Stability: 23/100</title>
+</circle>
+<circle cx="563.33" cy="298.33" r="14.15" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Libya Social Support: 1.216, Happiness Score: 5.597, Stability: 46/100</title>
+</circle>
+<circle cx="638.25" cy="280.66" r="12.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Russia Social Support: 1.338, Happiness Score: 5.799, Stability: 36/100</title>
+</circle>
+<circle cx="609.34" cy="292.63" r="7.46" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Jamaica Social Support: 1.291, Happiness Score: 5.662, Stability: 16/100</title>
+</circle>
+<circle cx="448.40" cy="286.42" r="8.86" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Cyprus Social Support: 1.029, Happiness Score: 5.733, Stability: 22/100</title>
+</circle>
+<circle cx="476.14" cy="292.14" r="5.27" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Algeria Social Support: 1.074, Happiness Score: 5.668, Stability: 6/100</title>
+</circle>
+<circle cx="439.41" cy="297.52" r="6.51" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kosovo Social Support: 1.014, Happiness Score: 5.606, Stability: 11/100</title>
+</circle>
+<circle cx="655.47" cy="299.63" r="8.32" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Turkmenistan Social Support: 1.366, Happiness Score: 5.582, Stability: 20/100</title>
+</circle>
+<circle cx="521.61" cy="288.72" r="9.27" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mauritius Social Support: 1.148, Happiness Score: 5.707, Stability: 24/100</title>
+</circle>
+<circle cx="653.89" cy="294.75" r="9.15" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Estonia Social Support: 1.363, Happiness Score: 5.638, Stability: 23/100</title>
+</circle>
+<circle cx="511.16" cy="328.57" r="12.39" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Indonesia Social Support: 1.131, Happiness Score: 5.252, Stability: 38/100</title>
+</circle>
+<circle cx="515.61" cy="337.11" r="11.96" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Vietnam Social Support: 1.138, Happiness Score: 5.155, Stability: 36/100</title>
+</circle>
+<circle cx="541.35" cy="314.25" r="16.67" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Turkey Social Support: 1.180, Happiness Score: 5.415, Stability: 58/100</title>
+</circle>
+<circle cx="597.01" cy="335.47" r="12.67" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kyrgyzstan Social Support: 1.271, Happiness Score: 5.173, Stability: 39/100</title>
+</circle>
+<circle cx="436.41" cy="339.50" r="9.90" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Nigeria Social Support: 1.010, Happiness Score: 5.127, Stability: 27/100</title>
+</circle>
+<circle cx="554.54" cy="339.73" r="13.93" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bhutan Social Support: 1.202, Happiness Score: 5.125, Stability: 45/100</title>
+</circle>
+<circle cx="450.03" cy="330.57" r="22.62" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Azerbaijan Social Support: 1.032, Happiness Score: 5.229, Stability: 85/100</title>
+</circle>
+<circle cx="189.93" cy="320.51" r="8.24" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Pakistan Social Support: 0.609, Happiness Score: 5.344, Stability: 19/100</title>
+</circle>
+<circle cx="509.86" cy="334.92" r="9.64" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Jordan Social Support: 1.129, Happiness Score: 5.180, Stability: 26/100</title>
+</circle>
+<circle cx="495.16" cy="325.07" r="10.60" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Montenegro Social Support: 1.105, Happiness Score: 5.292, Stability: 30/100</title>
+</circle>
+<circle cx="451.21" cy="331.47" r="19.60" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>China Social Support: 1.034, Happiness Score: 5.219, Stability: 71/100</title>
+</circle>
+<circle cx="388.91" cy="387.10" r="5.75" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Zambia Social Support: 0.932, Happiness Score: 4.584, Stability: 8/100</title>
+</circle>
+<circle cx="456.95" cy="289.44" r="5.87" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Romania Social Support: 1.043, Happiness Score: 5.698, Stability: 8/100</title>
+</circle>
+<circle cx="532.97" cy="320.93" r="8.84" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Serbia Social Support: 1.167, Happiness Score: 5.339, Stability: 22/100</title>
+</circle>
+<circle cx="591.64" cy="323.96" r="7.50" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Portugal Social Support: 1.262, Happiness Score: 5.305, Stability: 16/100</title>
+</circle>
+<circle cx="598.96" cy="291.39" r="6.05" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Latvia Social Support: 1.274, Happiness Score: 5.676, Stability: 9/100</title>
+</circle>
+<circle cx="525.56" cy="316.70" r="8.16" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Philippines Social Support: 1.155, Happiness Score: 5.387, Stability: 19/100</title>
+</circle>
+<circle cx="231.33" cy="335.57" r="13.98" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Morocco Social Support: 0.676, Happiness Score: 5.172, Stability: 45/100</title>
+</circle>
+<circle cx="279.78" cy="375.86" r="10.68" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Albania Social Support: 0.755, Happiness Score: 4.713, Stability: 30/100</title>
+</circle>
+<circle cx="420.93" cy="336.48" r="10.20" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bosnia and Herzegovina Social Support: 0.984, Happiness Score: 5.162, Stability: 28/100</title>
+</circle>
+<circle cx="604.10" cy="333.19" r="8.58" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Dominican Republic Social Support: 1.282, Happiness Score: 5.199, Stability: 21/100</title>
+</circle>
+<circle cx="668.07" cy="348.11" r="9.52" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mongolia Social Support: 1.386, Happiness Score: 5.029, Stability: 25/100</title>
+</circle>
+<circle cx="465.12" cy="337.31" r="8.51" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Greece Social Support: 1.056, Happiness Score: 5.152, Stability: 20/100</title>
+</circle>
+<circle cx="427.36" cy="337.55" r="8.86" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Lebanon Social Support: 0.995, Happiness Score: 5.150, Stability: 22/100</title>
+</circle>
+<circle cx="588.91" cy="321.79" r="5.84" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Hungary Social Support: 1.258, Happiness Score: 5.329, Stability: 8/100</title>
+</circle>
+<circle cx="466.71" cy="329.56" r="5.38" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Honduras Social Support: 1.059, Happiness Score: 5.241, Stability: 6/100</title>
+</circle>
+<circle cx="448.59" cy="342.09" r="7.42" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Tajikistan Social Support: 1.029, Happiness Score: 5.098, Stability: 16/100</title>
+</circle>
+<circle cx="284.17" cy="374.48" r="8.08" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Tunisia Social Support: 0.762, Happiness Score: 4.728, Stability: 19/100</title>
+</circle>
+<circle cx="462.67" cy="373.76" r="23.64" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Palestinian Territories Social Support: 1.052, Happiness Score: 4.737, Stability: 89/100</title>
+</circle>
+<circle cx="208.08" cy="387.47" r="13.77" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bangladesh Social Support: 0.638, Happiness Score: 4.580, Stability: 44/100</title>
+</circle>
+<circle cx="216.18" cy="377.91" r="14.24" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Iran Social Support: 0.652, Happiness Score: 4.689, Stability: 47/100</title>
+</circle>
+<circle cx="604.48" cy="411.40" r="7.72" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ukraine Social Support: 1.283, Happiness Score: 4.307, Stability: 17/100</title>
+</circle>
+<circle cx="349.39" cy="392.01" r="13.85" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Iraq Social Support: 0.868, Happiness Score: 4.528, Stability: 45/100</title>
+</circle>
+<circle cx="589.29" cy="379.14" r="11.08" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>South Africa Social Support: 1.258, Happiness Score: 4.675, Stability: 32/100</title>
+</circle>
+<circle cx="284.22" cy="391.31" r="6.18" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ghana Social Support: 0.762, Happiness Score: 4.536, Stability: 10/100</title>
+</circle>
+<circle cx="435.25" cy="437.75" r="5.71" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Zimbabwe Social Support: 1.008, Happiness Score: 4.007, Stability: 8/100</title>
+</circle>
+<circle cx="300.78" cy="452.43" r="5.35" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Liberia Social Support: 0.789, Happiness Score: 3.839, Stability: 6/100</title>
+</circle>
+<circle cx="177.19" cy="412.23" r="8.40" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>India Social Support: 0.588, Happiness Score: 4.298, Stability: 20/100</title>
+</circle>
+<circle cx="194.47" cy="450.12" r="5.62" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Haiti Social Support: 0.616, Happiness Score: 3.866, Stability: 7/100</title>
+</circle>
+<circle cx="467.15" cy="407.97" r="12.39" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Congo (Kinshasa) Social Support: 1.060, Happiness Score: 4.346, Stability: 38/100</title>
+</circle>
+<circle cx="454.46" cy="367.11" r="9.34" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Nepal Social Support: 1.039, Happiness Score: 4.812, Stability: 24/100</title>
+</circle>
+<circle cx="286.72" cy="401.23" r="13.65" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ethiopia Social Support: 0.766, Happiness Score: 4.423, Stability: 44/100</title>
+</circle>
+<circle cx="334.79" cy="389.31" r="11.66" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Sierra Leone Social Support: 0.844, Happiness Score: 4.559, Stability: 35/100</title>
+</circle>
+<circle cx="479.03" cy="407.21" r="12.55" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mauritania Social Support: 1.079, Happiness Score: 4.355, Stability: 39/100</title>
+</circle>
+<circle cx="413.29" cy="398.94" r="15.79" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kenya Social Support: 0.972, Happiness Score: 4.449, Stability: 54/100</title>
+</circle>
+<circle cx="363.39" cy="403.86" r="14.19" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Armenia Social Support: 0.891, Happiness Score: 4.393, Stability: 46/100</title>
+</circle>
+<circle cx="496.56" cy="453.24" r="6.27" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Botswana Social Support: 1.107, Happiness Score: 3.830, Stability: 10/100</title>
+</circle>
+<circle cx="416.61" cy="404.76" r="13.91" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Myanmar Social Support: 0.977, Happiness Score: 4.383, Stability: 45/100</title>
+</circle>
+<circle cx="111.53" cy="408.63" r="13.24" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Georgia Social Support: 0.481, Happiness Score: 4.339, Stability: 42/100</title>
+</circle>
+<circle cx="82.64" cy="448.59" r="5.90" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Malawi Social Support: 0.434, Happiness Score: 3.883, Stability: 9/100</title>
+</circle>
+<circle cx="517.32" cy="403.92" r="16.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Sri Lanka Social Support: 1.141, Happiness Score: 4.393, Stability: 55/100</title>
+</circle>
+<circle cx="339.49" cy="377.33" r="6.36" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Cameroon Social Support: 0.852, Happiness Score: 4.696, Stability: 11/100</title>
+</circle>
+<circle cx="614.25" cy="384.10" r="5.84" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bulgaria Social Support: 1.299, Happiness Score: 4.619, Stability: 8/100</title>
+</circle>
+<circle cx="345.21" cy="405.44" r="7.93" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Egypt Social Support: 0.861, Happiness Score: 4.375, Stability: 18/100</title>
+</circle>
+<circle cx="347.75" cy="471.14" r="6.77" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Yemen Social Support: 0.865, Happiness Score: 3.626, Stability: 13/100</title>
+</circle>
+<circle cx="494.22" cy="419.13" r="8.75" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mali Social Support: 1.104, Happiness Score: 4.219, Stability: 22/100</title>
+</circle>
+<circle cx="256.20" cy="405.25" r="6.49" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Congo (Brazzaville) Social Support: 0.717, Happiness Score: 4.377, Stability: 11/100</title>
+</circle>
+<circle cx="471.29" cy="436.56" r="9.05" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Uganda Social Support: 1.066, Happiness Score: 4.020, Stability: 23/100</title>
+</circle>
+<circle cx="452.77" cy="403.79" r="6.36" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Senegal Social Support: 1.036, Happiness Score: 4.394, Stability: 11/100</title>
+</circle>
+<circle cx="446.68" cy="402.58" r="5.74" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Gabon Social Support: 1.026, Happiness Score: 4.408, Stability: 8/100</title>
+</circle>
+<circle cx="308.97" cy="429.16" r="6.44" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Niger Social Support: 0.802, Happiness Score: 4.105, Stability: 11/100</title>
+</circle>
+<circle cx="354.38" cy="420.33" r="5.98" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Cambodia Social Support: 0.876, Happiness Score: 4.205, Stability: 9/100</title>
+</circle>
+<circle cx="393.22" cy="485.15" r="7.64" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Tanzania Social Support: 0.939, Happiness Score: 3.466, Stability: 17/100</title>
+</circle>
+<circle cx="291.04" cy="460.65" r="12.51" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Madagascar Social Support: 0.773, Happiness Score: 3.745, Stability: 39/100</title>
+</circle>
+<circle cx="309.87" cy="438.04" r="6.57" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Chad Social Support: 0.804, Happiness Score: 4.003, Stability: 12/100</title>
+</circle>
+<circle cx="207.61" cy="451.17" r="5.58" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Guinea Social Support: 0.638, Happiness Score: 3.854, Stability: 7/100</title>
+</circle>
+<circle cx="299.10" cy="414.38" r="4.95" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ivory Coast Social Support: 0.786, Happiness Score: 4.273, Stability: 4/100</title>
+</circle>
+<circle cx="390.98" cy="431.86" r="5.49" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Burkina Faso Social Support: 0.936, Happiness Score: 4.074, Stability: 7/100</title>
+</circle>
+<circle cx="67.50" cy="481.04" r="7.83" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Afghanistan Social Support: 0.410, Happiness Score: 3.513, Stability: 17/100</title>
+</circle>
+<circle cx="300.40" cy="487.55" r="17.07" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Rwanda Social Support: 0.788, Happiness Score: 3.439, Stability: 59/100</title>
+</circle>
+<circle cx="24.89" cy="447.01" r="4.59" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Benin Social Support: 0.340, Happiness Score: 3.901, Stability: 3/100</title>
+</circle>
+<circle cx="34.40" cy="500.38" r="7.81" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Syria Social Support: 0.356, Happiness Score: 3.292, Stability: 17/100</title>
+</circle>
+<circle cx="105.05" cy="519.07" r="5.78" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Burundi Social Support: 0.471, Happiness Score: 3.079, Stability: 8/100</title>
+</circle>
+<circle cx="14.49" cy="478.29" r="5.02" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Togo Social Support: 0.324, Happiness Score: 3.544, Stability: 5/100</title>
+</circle>
+  <text x="815.80" y="154.54" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Iceland</text>
+<text x="736.86" y="124.89" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">New Zealand</text>
+<text x="686.36" y="183.22" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Belgium</text>
+<text x="509.04" y="217.04" text-anchor="end" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Saudi Arabia</text>
+<text x="312.05" y="449.38" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Ivory Coast</text>
+<text x="37.48" y="460.01" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Benin</text>
+<text x="27.52" y="501.29" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Togo</text>
+  <text x="123.00000000000001" y="556" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >0.5</text>
+<text x="430.5" y="556" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >1.0</text>
+  <text x="-14" y="531" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >3.0</text>
+<text x="-14" y="443.33333333333337" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >4.0</text>
+<text x="-14" y="355.6666666666667" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >5.0</text>
+<text x="-14" y="268" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >6.0</text>
+<text x="-14" y="180.33333333333337" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >7.0</text>
+<text x="-14" y="92.66666666666663" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >8.0</text>
+<text x="-14" y="5" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >9.0</text>
+  <text x="369" y="594" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="650" font-family="Inter, Arial, sans-serif" >Social support</text>
+  <text x="-263" y="-52" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="650" font-family="Inter, Arial, sans-serif" transform="rotate(-90)">Happiness score</text>
+  <g transform="translate(12,12)" font-family="Inter, Arial, sans-serif">
+    <text x="0" y="0" text-anchor="start" fill="#6B6B6B" font-size="16" font-weight="650" font-family="Inter, Arial, sans-serif" >Bubble size = stability (more stable = larger)</text>
+    <circle cx="10" cy="34" r="5" fill="none" stroke="#4A4A4A" stroke-opacity="0.7" stroke-width="1.4"/>
+    <circle cx="150" cy="34" r="18" fill="none" stroke="#4A4A4A" stroke-opacity="0.7" stroke-width="1.4"/>
+    <text x="22" y="39" text-anchor="start" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >more variation</text>
+    <text x="174" y="39" text-anchor="start" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >more stable</text>
+  </g>
+</g>
+</svg>

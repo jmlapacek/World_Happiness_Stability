@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="How Much Happiness Scores Change Over Time.">
+  <rect width="1000" height="700" fill="#FFFBEA"/>
+  <g transform="translate(90,76)">
+  <text x="424" y="-34" text-anchor="middle" fill="#262626" font-size="22" font-weight="750" font-family="Inter, Arial, sans-serif" >How Much Happiness Scores</text>
+  <text x="424" y="-8" text-anchor="middle" fill="#262626" font-size="22" font-weight="750" font-family="Inter, Arial, sans-serif" >Change Over Time</text>
+  <line x1="0" x2="0" y1="0" y2="538" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="188.44444444444446" x2="188.44444444444446" y1="0" y2="538" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="376.8888888888889" x2="376.8888888888889" y1="0" y2="538" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="565.3333333333333" x2="565.3333333333333" y1="0" y2="538" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="753.7777777777778" x2="753.7777777777778" y1="0" y2="538" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+  <line x1="0" x2="848" y1="538" y2="538" stroke="#D0D0D0"/>
+  <rect x="0" y="0.53" width="14.95" height="2.75" fill="#2C7BE5" opacity="1">
+  <title>Belgium Change amount: 0.016, Typical happiness score: 6.921</title>
+</rect>
+<rect x="0" y="4.35" width="15.36" height="2.75" fill="#2C7BE5" opacity="1">
+  <title>New Zealand Change amount: 0.016, Typical happiness score: 7.313</title>
+</rect>
+<rect x="0" y="8.17" width="20.14" height="2.75" fill="#2C7BE5" opacity="1">
+  <title>Saudi Arabia Change amount: 0.021, Typical happiness score: 6.376</title>
+</rect>
+<rect x="0" y="11.98" width="20.89" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Ecuador Change amount: 0.022, Typical happiness score: 5.992</title>
+</rect>
+<rect x="0" y="15.80" width="23.81" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Iceland Change amount: 0.025, Typical happiness score: 7.511</title>
+</rect>
+<rect x="0" y="19.61" width="26.03" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Australia Change amount: 0.028, Typical happiness score: 7.276</title>
+</rect>
+<rect x="0" y="23.43" width="26.43" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Palestinian Territories Change amount: 0.028, Typical happiness score: 4.737</title>
+</rect>
+<rect x="0" y="27.24" width="27.74" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Denmark Change amount: 0.029, Typical happiness score: 7.546</title>
+</rect>
+<rect x="0" y="31.06" width="28.69" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Sweden Change amount: 0.030, Typical happiness score: 7.319</title>
+</rect>
+<rect x="0" y="34.87" width="29.73" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Spain Change amount: 0.032, Typical happiness score: 6.351</title>
+</rect>
+<rect x="0" y="38.69" width="30.40" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Norway Change amount: 0.032, Typical happiness score: 7.541</title>
+</rect>
+<rect x="0" y="42.51" width="30.92" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Azerbaijan Change amount: 0.033, Typical happiness score: 5.229</title>
+</rect>
+<rect x="0" y="46.32" width="31.26" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Japan Change amount: 0.033, Typical happiness score: 5.926</title>
+</rect>
+<rect x="0" y="50.14" width="36.28" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Ireland Change amount: 0.038, Typical happiness score: 6.964</title>
+</rect>
+<rect x="0" y="53.95" width="36.75" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Switzerland Change amount: 0.039, Typical happiness score: 7.511</title>
+</rect>
+<rect x="0" y="57.77" width="42.88" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Kazakhstan Change amount: 0.046, Typical happiness score: 5.838</title>
+</rect>
+<rect x="0" y="61.58" width="44.17" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Bolivia Change amount: 0.047, Typical happiness score: 5.813</title>
+</rect>
+<rect x="0" y="65.40" width="44.88" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>China Change amount: 0.048, Typical happiness score: 5.219</title>
+</rect>
+<rect x="0" y="69.22" width="49.95" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Netherlands Change amount: 0.053, Typical happiness score: 7.405</title>
+</rect>
+<rect x="0" y="73.03" width="51.10" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>South Korea Change amount: 0.054, Typical happiness score: 5.885</title>
+</rect>
+<rect x="0" y="76.85" width="51.25" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Peru Change amount: 0.054, Typical happiness score: 5.728</title>
+</rect>
+<rect x="0" y="80.66" width="52.74" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Canada Change amount: 0.056, Typical happiness score: 7.351</title>
+</rect>
+<rect x="0" y="84.48" width="54.78" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>France Change amount: 0.058, Typical happiness score: 6.515</title>
+</rect>
+<rect x="0" y="88.29" width="57.04" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Costa Rica Change amount: 0.061, Typical happiness score: 7.126</title>
+</rect>
+<rect x="0" y="92.11" width="58.78" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Rwanda Change amount: 0.062, Typical happiness score: 3.439</title>
+</rect>
+<rect x="0" y="95.92" width="61.32" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Turkey Change amount: 0.065, Typical happiness score: 5.415</title>
+</rect>
+<rect x="0" y="99.74" width="65.81" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Sri Lanka Change amount: 0.070, Typical happiness score: 4.393</title>
+</rect>
+<rect x="0" y="103.56" width="67.27" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Kenya Change amount: 0.071, Typical happiness score: 4.449</title>
+</rect>
+<rect x="0" y="107.37" width="68.07" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Slovakia Change amount: 0.072, Typical happiness score: 6.108</title>
+</rect>
+<rect x="0" y="111.19" width="72.79" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Uzbekistan Change amount: 0.077, Typical happiness score: 6.046</title>
+</rect>
+<rect x="0" y="115.00" width="76.79" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Austria Change amount: 0.082, Typical happiness score: 7.142</title>
+</rect>
+<rect x="0" y="118.82" width="77.75" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Luxembourg Change amount: 0.083, Typical happiness score: 6.936</title>
+</rect>
+<rect x="0" y="122.63" width="79.50" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Iran Change amount: 0.084, Typical happiness score: 4.689</title>
+</rect>
+<rect x="0" y="126.45" width="79.91" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Armenia Change amount: 0.085, Typical happiness score: 4.393</title>
+</rect>
+<rect x="0" y="130.26" width="80.28" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Libya Change amount: 0.085, Typical happiness score: 5.597</title>
+</rect>
+<rect x="0" y="134.08" width="80.29" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>El Salvador Change amount: 0.085, Typical happiness score: 6.124</title>
+</rect>
+<rect x="0" y="137.90" width="81.83" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Morocco Change amount: 0.087, Typical happiness score: 5.172</title>
+</rect>
+<rect x="0" y="141.71" width="82.27" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Bhutan Change amount: 0.087, Typical happiness score: 5.125</title>
+</rect>
+<rect x="0" y="145.53" width="82.34" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Uruguay Change amount: 0.087, Typical happiness score: 6.431</title>
+</rect>
+<rect x="0" y="149.34" width="82.48" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Myanmar Change amount: 0.088, Typical happiness score: 4.383</title>
+</rect>
+<rect x="0" y="153.16" width="83.04" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Iraq Change amount: 0.088, Typical happiness score: 4.528</title>
+</rect>
+<rect x="0" y="156.97" width="83.77" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Bangladesh Change amount: 0.089, Typical happiness score: 4.580</title>
+</rect>
+<rect x="0" y="160.79" width="84.92" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Ethiopia Change amount: 0.090, Typical happiness score: 4.423</title>
+</rect>
+<rect x="0" y="164.61" width="85.51" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Germany Change amount: 0.091, Typical happiness score: 6.929</title>
+</rect>
+<rect x="0" y="168.42" width="86.94" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Bahrain Change amount: 0.092, Typical happiness score: 6.114</title>
+</rect>
+<rect x="0" y="172.24" width="88.93" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Georgia Change amount: 0.094, Typical happiness score: 4.339</title>
+</rect>
+<rect x="0" y="176.05" width="89.14" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Qatar Change amount: 0.095, Typical happiness score: 6.422</title>
+</rect>
+<rect x="0" y="179.87" width="93.92" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>United States Change amount: 0.100, Typical happiness score: 6.999</title>
+</rect>
+<rect x="0" y="183.68" width="95.14" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Kyrgyzstan Change amount: 0.101, Typical happiness score: 5.173</title>
+</rect>
+<rect x="0" y="187.50" width="95.86" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Italy Change amount: 0.102, Typical happiness score: 6.022</title>
+</rect>
+<rect x="0" y="191.31" width="96.17" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Kuwait Change amount: 0.102, Typical happiness score: 6.149</title>
+</rect>
+<rect x="0" y="195.13" width="96.52" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Mauritania Change amount: 0.102, Typical happiness score: 4.355</title>
+</rect>
+<rect x="0" y="198.95" width="96.99" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Madagascar Change amount: 0.103, Typical happiness score: 3.745</title>
+</rect>
+<rect x="0" y="202.76" width="98.31" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Indonesia Change amount: 0.104, Typical happiness score: 5.252</title>
+</rect>
+<rect x="0" y="206.58" width="98.33" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Congo (Kinshasa) Change amount: 0.104, Typical happiness score: 4.346</title>
+</rect>
+<rect x="0" y="210.39" width="101.29" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Chile Change amount: 0.107, Typical happiness score: 6.589</title>
+</rect>
+<rect x="0" y="214.21" width="103.18" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Russia Change amount: 0.110, Typical happiness score: 5.799</title>
+</rect>
+<rect x="0" y="218.02" width="103.67" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Vietnam Change amount: 0.110, Typical happiness score: 5.155</title>
+</rect>
+<rect x="0" y="221.84" width="104.79" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Nicaragua Change amount: 0.111, Typical happiness score: 6.027</title>
+</rect>
+<rect x="0" y="225.65" width="107.72" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Sierra Leone Change amount: 0.114, Typical happiness score: 4.559</title>
+</rect>
+<rect x="0" y="229.47" width="111.52" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Czech Republic Change amount: 0.118, Typical happiness score: 6.655</title>
+</rect>
+<rect x="0" y="233.29" width="111.94" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>United Arab Emirates Change amount: 0.119, Typical happiness score: 6.744</title>
+</rect>
+<rect x="0" y="237.10" width="112.48" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Guatemala Change amount: 0.119, Typical happiness score: 6.344</title>
+</rect>
+<rect x="0" y="240.92" width="113.32" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Lithuania Change amount: 0.120, Typical happiness score: 5.930</title>
+</rect>
+<rect x="0" y="244.73" width="116.22" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>South Africa Change amount: 0.123, Typical happiness score: 4.675</title>
+</rect>
+<rect x="0" y="248.55" width="122.71" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Albania Change amount: 0.130, Typical happiness score: 4.713</title>
+</rect>
+<rect x="0" y="252.36" width="123.98" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Montenegro Change amount: 0.132, Typical happiness score: 5.292</title>
+</rect>
+<rect x="0" y="256.18" width="125.99" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Slovenia Change amount: 0.134, Typical happiness score: 5.888</title>
+</rect>
+<rect x="0" y="260.00" width="127.51" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Colombia Change amount: 0.135, Typical happiness score: 6.340</title>
+</rect>
+<rect x="0" y="263.81" width="131.26" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Bosnia and Herzegovina Change amount: 0.139, Typical happiness score: 5.162</title>
+</rect>
+<rect x="0" y="267.63" width="131.51" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Paraguay Change amount: 0.140, Typical happiness score: 5.667</title>
+</rect>
+<rect x="0" y="271.44" width="133.25" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Finland Change amount: 0.141, Typical happiness score: 7.538</title>
+</rect>
+<rect x="0" y="275.26" width="134.25" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Malta Change amount: 0.142, Typical happiness score: 6.534</title>
+</rect>
+<rect x="0" y="279.07" width="137.20" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Nigeria Change amount: 0.146, Typical happiness score: 5.127</title>
+</rect>
+<rect x="0" y="282.89" width="139.27" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Moldova Change amount: 0.148, Typical happiness score: 5.759</title>
+</rect>
+<rect x="0" y="286.70" width="142.92" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Jordan Change amount: 0.152, Typical happiness score: 5.180</title>
+</rect>
+<rect x="0" y="290.52" width="144.77" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Poland Change amount: 0.154, Typical happiness score: 5.981</title>
+</rect>
+<rect x="0" y="294.34" width="145.44" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Mongolia Change amount: 0.154, Typical happiness score: 5.029</title>
+</rect>
+<rect x="0" y="298.15" width="149.86" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Nepal Change amount: 0.159, Typical happiness score: 4.812</title>
+</rect>
+<rect x="0" y="301.97" width="151.39" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Mauritius Change amount: 0.161, Typical happiness score: 5.707</title>
+</rect>
+<rect x="0" y="305.78" width="154.41" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Estonia Change amount: 0.164, Typical happiness score: 5.638</title>
+</rect>
+<rect x="0" y="309.60" width="156.63" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Croatia Change amount: 0.166, Typical happiness score: 5.459</title>
+</rect>
+<rect x="0" y="313.41" width="157.13" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Uganda Change amount: 0.167, Typical happiness score: 4.020</title>
+</rect>
+<rect x="0" y="317.23" width="161.42" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Israel Change amount: 0.171, Typical happiness score: 7.142</title>
+</rect>
+<rect x="0" y="321.04" width="162.25" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Cyprus Change amount: 0.172, Typical happiness score: 5.733</title>
+</rect>
+<rect x="0" y="324.86" width="162.25" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Lebanon Change amount: 0.172, Typical happiness score: 5.150</title>
+</rect>
+<rect x="0" y="328.68" width="162.77" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Serbia Change amount: 0.173, Typical happiness score: 5.339</title>
+</rect>
+<rect x="0" y="332.49" width="165.12" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Mali Change amount: 0.175, Typical happiness score: 4.219</title>
+</rect>
+<rect x="0" y="336.31" width="165.48" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Panama Change amount: 0.176, Typical happiness score: 6.538</title>
+</rect>
+<rect x="0" y="340.12" width="170.22" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Dominican Republic Change amount: 0.181, Typical happiness score: 5.199</title>
+</rect>
+<rect x="0" y="343.94" width="172.44" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Greece Change amount: 0.183, Typical happiness score: 5.152</title>
+</rect>
+<rect x="0" y="347.75" width="175.58" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>United Kingdom Change amount: 0.186, Typical happiness score: 6.910</title>
+</rect>
+<rect x="0" y="351.57" width="176.06" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>India Change amount: 0.187, Typical happiness score: 4.298</title>
+</rect>
+<rect x="0" y="355.39" width="177.54" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Belarus Change amount: 0.188, Typical happiness score: 5.598</title>
+</rect>
+<rect x="0" y="359.20" width="178.61" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Turkmenistan Change amount: 0.190, Typical happiness score: 5.582</title>
+</rect>
+<rect x="0" y="363.02" width="181.21" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Pakistan Change amount: 0.192, Typical happiness score: 5.344</title>
+</rect>
+<rect x="0" y="366.83" width="183.87" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Philippines Change amount: 0.195, Typical happiness score: 5.387</title>
+</rect>
+<rect x="0" y="370.65" width="186.70" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Tunisia Change amount: 0.198, Typical happiness score: 4.728</title>
+</rect>
+<rect x="0" y="374.46" width="191.26" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Thailand Change amount: 0.203, Typical happiness score: 6.287</title>
+</rect>
+<rect x="0" y="378.28" width="192.24" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Egypt Change amount: 0.204, Typical happiness score: 4.375</title>
+</rect>
+<rect x="0" y="382.09" width="194.69" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Argentina Change amount: 0.207, Typical happiness score: 6.459</title>
+</rect>
+<rect x="0" y="385.91" width="196.05" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Afghanistan Change amount: 0.208, Typical happiness score: 3.513</title>
+</rect>
+<rect x="0" y="389.73" width="196.84" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Syria Change amount: 0.209, Typical happiness score: 3.292</title>
+</rect>
+<rect x="0" y="393.54" width="199.09" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Singapore Change amount: 0.211, Typical happiness score: 6.543</title>
+</rect>
+<rect x="0" y="397.36" width="200.73" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Ukraine Change amount: 0.213, Typical happiness score: 4.307</title>
+</rect>
+<rect x="0" y="401.17" width="204.14" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Tanzania Change amount: 0.217, Typical happiness score: 3.466</title>
+</rect>
+<rect x="0" y="404.99" width="209.84" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Portugal Change amount: 0.223, Typical happiness score: 5.305</title>
+</rect>
+<rect x="0" y="408.80" width="211.73" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Jamaica Change amount: 0.225, Typical happiness score: 5.662</title>
+</rect>
+<rect x="0" y="412.62" width="213.77" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Tajikistan Change amount: 0.227, Typical happiness score: 5.098</title>
+</rect>
+<rect x="0" y="416.43" width="234.96" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Mexico Change amount: 0.249, Typical happiness score: 6.725</title>
+</rect>
+<rect x="0" y="420.25" width="248.59" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Yemen Change amount: 0.264, Typical happiness score: 3.626</title>
+</rect>
+<rect x="0" y="424.07" width="259.03" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Brazil Change amount: 0.275, Typical happiness score: 6.658</title>
+</rect>
+<rect x="0" y="427.88" width="261.18" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Chad Change amount: 0.277, Typical happiness score: 4.003</title>
+</rect>
+<rect x="0" y="431.70" width="265.30" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Kosovo Change amount: 0.282, Typical happiness score: 5.606</title>
+</rect>
+<rect x="0" y="435.51" width="266.56" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Congo (Brazzaville) Change amount: 0.283, Typical happiness score: 4.377</title>
+</rect>
+<rect x="0" y="439.33" width="270.72" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Niger Change amount: 0.287, Typical happiness score: 4.105</title>
+</rect>
+<rect x="0" y="443.14" width="276.04" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Senegal Change amount: 0.293, Typical happiness score: 4.394</title>
+</rect>
+<rect x="0" y="446.96" width="276.18" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Cameroon Change amount: 0.293, Typical happiness score: 4.696</title>
+</rect>
+<rect x="0" y="450.78" width="283.11" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Botswana Change amount: 0.300, Typical happiness score: 3.830</title>
+</rect>
+<rect x="0" y="454.59" width="290.81" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Ghana Change amount: 0.309, Typical happiness score: 4.536</title>
+</rect>
+<rect x="0" y="458.41" width="301.97" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Latvia Change amount: 0.320, Typical happiness score: 5.676</title>
+</rect>
+<rect x="0" y="462.22" width="308.55" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Cambodia Change amount: 0.327, Typical happiness score: 4.205</title>
+</rect>
+<rect x="0" y="466.04" width="313.78" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Malaysia Change amount: 0.333, Typical happiness score: 5.904</title>
+</rect>
+<rect x="0" y="469.85" width="315.53" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Malawi Change amount: 0.335, Typical happiness score: 3.883</title>
+</rect>
+<rect x="0" y="473.67" width="319.22" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Romania Change amount: 0.339, Typical happiness score: 5.698</title>
+</rect>
+<rect x="0" y="477.48" width="321.58" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Hungary Change amount: 0.341, Typical happiness score: 5.329</title>
+</rect>
+<rect x="0" y="481.30" width="321.93" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Bulgaria Change amount: 0.342, Typical happiness score: 4.619</title>
+</rect>
+<rect x="0" y="485.12" width="327.89" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Burundi Change amount: 0.348, Typical happiness score: 3.079</title>
+</rect>
+<rect x="0" y="488.93" width="330.94" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Zambia Change amount: 0.351, Typical happiness score: 4.584</title>
+</rect>
+<rect x="0" y="492.75" width="332.63" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Gabon Change amount: 0.353, Typical happiness score: 4.408</title>
+</rect>
+<rect x="0" y="496.56" width="335.30" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Zimbabwe Change amount: 0.356, Typical happiness score: 4.007</title>
+</rect>
+<rect x="0" y="500.38" width="345.82" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Haiti Change amount: 0.367, Typical happiness score: 3.866</title>
+</rect>
+<rect x="0" y="504.19" width="351.32" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Guinea Change amount: 0.373, Typical happiness score: 3.854</title>
+</rect>
+<rect x="0" y="508.01" width="361.70" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Burkina Faso Change amount: 0.384, Typical happiness score: 4.074</title>
+</rect>
+<rect x="0" y="511.82" width="376.43" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Honduras Change amount: 0.400, Typical happiness score: 5.241</title>
+</rect>
+<rect x="0" y="515.64" width="380.03" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Liberia Change amount: 0.403, Typical happiness score: 3.839</title>
+</rect>
+<rect x="0" y="519.46" width="392.02" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Algeria Change amount: 0.416, Typical happiness score: 5.668</title>
+</rect>
+<rect x="0" y="523.27" width="433.26" height="2.75" fill="#4A4650" opacity="0.66">
+  <title>Togo Change amount: 0.460, Typical happiness score: 3.544</title>
+</rect>
+<rect x="0" y="527.09" width="447.27" height="2.75" fill="#2C7BE5" opacity="1">
+  <title>Ivory Coast Change amount: 0.475, Typical happiness score: 4.273</title>
+</rect>
+<rect x="0" y="530.90" width="527.99" height="2.75" fill="#2C7BE5" opacity="1">
+  <title>Benin Change amount: 0.560, Typical happiness score: 3.901</title>
+</rect>
+<rect x="0" y="534.72" width="756.74" height="2.75" fill="#2C7BE5" opacity="1">
+  <title>Venezuela Change amount: 0.803, Typical happiness score: 5.531</title>
+</rect>
+  <text x="0" y="568" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >0.0</text>
+<text x="188.44444444444446" y="568" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >0.2</text>
+<text x="376.8888888888889" y="568" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >0.4</text>
+<text x="565.3333333333333" y="568" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >0.6</text>
+<text x="753.7777777777778" y="568" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >0.8</text>
+  <text x="424" y="606" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="650" font-family="Inter, Arial, sans-serif" >Amount of change in happiness score</text>
+  <text x="-269" y="-62" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="650" font-family="Inter, Arial, sans-serif" transform="rotate(-90)">Countries (ranked by stability)</text>
+  <text x="305.28" y="64.56" text-anchor="start" fill="#2C7BE5" font-size="17" font-weight="750" font-family="Inter, Arial, sans-serif" >Most stable</text>
+<text x="305.28" y="87.56" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >Belgium</text>
+<path d="M299.28,82.56 L16.95263933249055,1.9078014184397163" fill="none" stroke="#2C7BE5" stroke-width="1"/>
+<text x="305.28" y="106.56" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >New Zealand</text>
+<path d="M299.28,101.56 L17.355622274696962,5.723404255319149" fill="none" stroke="#2C7BE5" stroke-width="1"/>
+<text x="305.28" y="125.56" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >Saudi Arabia</text>
+<path d="M299.28,120.56 L22.138041246595108,9.539007092198581" fill="none" stroke="#2C7BE5" stroke-width="1"/>
+  <text x="542.72" y="387.36" text-anchor="end" fill="#2C7BE5" font-size="17" font-weight="750" font-family="Inter, Arial, sans-serif" >Most variable</text>
+<text x="542.72" y="410.36" text-anchor="end" fill="#2C7BE5" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >Venezuela</text>
+<path d="M548.72,405.36 L761.741271369401,536.0921985815603" fill="none" stroke="#2C7BE5" stroke-width="1"/>
+<text x="542.72" y="429.36" text-anchor="end" fill="#2C7BE5" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >Benin</text>
+<path d="M548.72,424.36 L532.9926099657533,532.2765957446808" fill="none" stroke="#2C7BE5" stroke-width="1"/>
+<text x="542.72" y="448.36" text-anchor="end" fill="#2C7BE5" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >Ivory Coast</text>
+<path d="M548.72,443.36 L452.266216071296,528.4609929078014" fill="none" stroke="#2C7BE5" stroke-width="1"/>
+</g>
+</svg>

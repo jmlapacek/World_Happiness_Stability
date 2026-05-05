@@ -1,0 +1,465 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="Influence of GDP on Happiness Index Stability.">
+  <rect width="1000" height="700" fill="#FFFBEA"/>
+  <g transform="translate(78,88)">
+  <text x="0" y="-56" text-anchor="start" fill="#262626" font-size="22" font-weight="750" font-family="Inter, Arial, sans-serif" >Influence of GDP on</text>
+  <text x="0" y="-30" text-anchor="start" fill="#262626" font-size="22" font-weight="750" font-family="Inter, Arial, sans-serif" >Happiness Index Stability</text>
+  <line x1="0" x2="738" y1="526" y2="526" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="438.33333333333337" y2="438.33333333333337" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="350.6666666666667" y2="350.6666666666667" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="263" y2="263" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="175.33333333333337" y2="175.33333333333337" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="87.66666666666663" y2="87.66666666666663" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+<line x1="0" x2="738" y1="0" y2="0" stroke="#E6E6E6" stroke-width="1" opacity="0.58"/>
+  <line x1="0" x2="738" y1="526" y2="526" stroke="#D0D0D0"/>
+  <line x1="0" x2="0" y1="0" y2="526" stroke="#D0D0D0"/>
+  <circle cx="603.59" cy="130.50" r="21.32" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Switzerland GDP: 1.472, Happiness Score: 7.511, Stability: 79/100</title>
+</circle>
+<circle cx="568.47" cy="130.54" r="24.22" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Iceland GDP: 1.387, Happiness Score: 7.511, Stability: 92/100</title>
+</circle>
+<circle cx="572.66" cy="127.47" r="23.34" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Denmark GDP: 1.397, Happiness Score: 7.546, Stability: 88/100</title>
+</circle>
+<circle cx="622.95" cy="127.91" r="22.74" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Norway GDP: 1.519, Happiness Score: 7.541, Stability: 85/100</title>
+</circle>
+<circle cx="569.13" cy="144.60" r="18.11" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Canada GDP: 1.388, Happiness Score: 7.351, Stability: 64/100</title>
+</circle>
+<circle cx="556.35" cy="128.19" r="10.10" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Finland GDP: 1.357, Happiness Score: 7.538, Stability: 28/100</title>
+</circle>
+<circle cx="578.52" cy="139.86" r="18.62" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Netherlands GDP: 1.411, Happiness Score: 7.405, Stability: 66/100</title>
+</circle>
+<circle cx="575.63" cy="147.35" r="23.13" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Sweden GDP: 1.404, Happiness Score: 7.319, Stability: 87/100</title>
+</circle>
+<circle cx="540.18" cy="147.89" r="25.93" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>New Zealand GDP: 1.318, Happiness Score: 7.313, Stability: 100/100</title>
+</circle>
+<circle cx="571.90" cy="151.12" r="23.73" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Australia GDP: 1.395, Happiness Score: 7.276, Stability: 90/100</title>
+</circle>
+<circle cx="534.53" cy="162.87" r="8.89" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Israel GDP: 1.304, Happiness Score: 7.142, Stability: 22/100</title>
+</circle>
+<circle cx="424.62" cy="164.27" r="17.36" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Costa Rica GDP: 1.036, Happiness Score: 7.126, Stability: 61/100</title>
+</circle>
+<circle cx="573.32" cy="162.88" r="14.55" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Austria GDP: 1.398, Happiness Score: 7.142, Stability: 48/100</title>
+</circle>
+<circle cx="442.54" cy="199.42" r="7.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mexico GDP: 1.079, Happiness Score: 6.725, Stability: 14/100</title>
+</circle>
+<circle cx="596.94" cy="175.44" r="12.78" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>United States GDP: 1.456, Happiness Score: 6.999, Stability: 40/100</title>
+</circle>
+<circle cx="423.62" cy="205.33" r="6.60" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Brazil GDP: 1.033, Happiness Score: 6.658, Stability: 12/100</title>
+</circle>
+<circle cx="671.45" cy="180.94" r="14.44" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Luxembourg GDP: 1.638, Happiness Score: 6.936, Stability: 47/100</title>
+</circle>
+<circle cx="598.77" cy="178.45" r="21.42" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ireland GDP: 1.460, Happiness Score: 6.964, Stability: 79/100</title>
+</circle>
+<circle cx="563.91" cy="182.22" r="26.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Belgium GDP: 1.375, Happiness Score: 6.921, Stability: 100/100</title>
+</circle>
+<circle cx="674.54" cy="197.76" r="11.36" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>United Arab Emirates GDP: 1.645, Happiness Score: 6.744, Stability: 33/100</title>
+</circle>
+<circle cx="548.40" cy="183.22" r="8.41" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>United Kingdom GDP: 1.338, Happiness Score: 6.910, Stability: 20/100</title>
+</circle>
+<circle cx="431.51" cy="304.08" r="4.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Venezuela GDP: 1.052, Happiness Score: 5.531, Stability: 0/100</title>
+</circle>
+<circle cx="652.78" cy="215.41" r="7.76" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Singapore GDP: 1.592, Happiness Score: 6.543, Stability: 17/100</title>
+</circle>
+<circle cx="470.79" cy="215.84" r="8.74" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Panama GDP: 1.148, Happiness Score: 6.538, Stability: 22/100</title>
+</circle>
+<circle cx="572.09" cy="181.56" r="13.59" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Germany GDP: 1.395, Happiness Score: 6.929, Stability: 44/100</title>
+</circle>
+<circle cx="481.06" cy="211.33" r="12.15" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Chile GDP: 1.173, Happiness Score: 6.589, Stability: 37/100</title>
+</circle>
+<circle cx="714.91" cy="226.02" r="13.22" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Qatar GDP: 1.744, Happiness Score: 6.422, Stability: 42/100</title>
+</circle>
+<circle cx="551.09" cy="217.83" r="17.75" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>France GDP: 1.344, Happiness Score: 6.515, Stability: 62/100</title>
+</circle>
+<circle cx="455.52" cy="222.73" r="7.87" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Argentina GDP: 1.111, Happiness Score: 6.459, Stability: 18/100</title>
+</circle>
+<circle cx="520.11" cy="205.61" r="11.39" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Czech Republic GDP: 1.269, Happiness Score: 6.655, Stability: 34/100</title>
+</circle>
+<circle cx="465.58" cy="225.20" r="13.92" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Uruguay GDP: 1.136, Happiness Score: 6.431, Stability: 45/100</title>
+</circle>
+<circle cx="407.09" cy="233.19" r="10.40" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Colombia GDP: 0.993, Happiness Score: 6.340, Stability: 29/100</title>
+</circle>
+<circle cx="430.51" cy="237.87" r="7.96" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Thailand GDP: 1.050, Happiness Score: 6.287, Stability: 18/100</title>
+</circle>
+<circle cx="590.20" cy="230.04" r="25.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Saudi Arabia GDP: 1.440, Happiness Score: 6.376, Stability: 95/100</title>
+</circle>
+<circle cx="532.51" cy="232.19" r="22.89" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Spain GDP: 1.299, Happiness Score: 6.351, Stability: 86/100</title>
+</circle>
+<circle cx="527.14" cy="216.19" r="10.05" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Malta GDP: 1.286, Happiness Score: 6.534, Stability: 27/100</title>
+</circle>
+<circle cx="637.82" cy="249.97" r="12.58" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kuwait GDP: 1.556, Happiness Score: 6.149, Stability: 39/100</title>
+</circle>
+<circle cx="340.14" cy="252.11" r="14.15" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>El Salvador GDP: 0.830, Happiness Score: 6.124, Stability: 46/100</title>
+</circle>
+<circle cx="330.71" cy="232.86" r="11.32" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Guatemala GDP: 0.807, Happiness Score: 6.344, Stability: 33/100</title>
+</circle>
+<circle cx="296.74" cy="258.95" r="15.05" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Uzbekistan GDP: 0.724, Happiness Score: 6.046, Stability: 50/100</title>
+</circle>
+<circle cx="510.86" cy="253.50" r="15.68" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Slovakia GDP: 1.246, Happiness Score: 6.108, Stability: 53/100</title>
+</circle>
+<circle cx="548.48" cy="269.50" r="22.54" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Japan GDP: 1.338, Happiness Score: 5.926, Stability: 84/100</title>
+</circle>
+<circle cx="538.97" cy="273.05" r="18.40" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>South Korea GDP: 1.315, Happiness Score: 5.885, Stability: 65/100</title>
+</circle>
+<circle cx="380.39" cy="263.70" r="24.85" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ecuador GDP: 0.928, Happiness Score: 5.992, Stability: 95/100</title>
+</circle>
+<circle cx="570.10" cy="253.02" r="13.44" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bahrain GDP: 1.390, Happiness Score: 6.114, Stability: 43/100</title>
+</circle>
+<circle cx="537.85" cy="261.04" r="12.60" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Italy GDP: 1.312, Happiness Score: 6.022, Stability: 39/100</title>
+</circle>
+<circle cx="314.58" cy="279.38" r="19.75" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bolivia GDP: 0.767, Happiness Score: 5.813, Stability: 72/100</title>
+</circle>
+<circle cx="275.28" cy="284.16" r="9.80" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Moldova GDP: 0.671, Happiness Score: 5.759, Stability: 26/100</title>
+</circle>
+<circle cx="350.64" cy="292.23" r="10.19" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Paraguay GDP: 0.855, Happiness Score: 5.667, Stability: 28/100</title>
+</circle>
+<circle cx="488.11" cy="277.17" r="20.01" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kazakhstan GDP: 1.191, Happiness Score: 5.838, Stability: 73/100</title>
+</circle>
+<circle cx="516.82" cy="272.82" r="10.49" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Slovenia GDP: 1.261, Happiness Score: 5.888, Stability: 29/100</title>
+</circle>
+<circle cx="505.61" cy="269.15" r="11.27" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Lithuania GDP: 1.233, Happiness Score: 5.930, Stability: 33/100</title>
+</circle>
+<circle cx="277.68" cy="260.60" r="11.88" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Nicaragua GDP: 0.677, Happiness Score: 6.027, Stability: 36/100</title>
+</circle>
+<circle cx="395.69" cy="286.81" r="18.38" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Peru GDP: 0.965, Happiness Score: 5.728, Stability: 65/100</title>
+</circle>
+<circle cx="444.86" cy="298.24" r="8.35" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Belarus GDP: 1.085, Happiness Score: 5.598, Stability: 20/100</title>
+</circle>
+<circle cx="495.71" cy="264.68" r="9.55" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Poland GDP: 1.209, Happiness Score: 5.981, Stability: 25/100</title>
+</circle>
+<circle cx="496.06" cy="271.42" r="5.92" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Malaysia GDP: 1.210, Happiness Score: 5.904, Stability: 9/100</title>
+</circle>
+<circle cx="472.45" cy="310.46" r="9.07" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Croatia GDP: 1.152, Happiness Score: 5.459, Stability: 23/100</title>
+</circle>
+<circle cx="436.99" cy="298.33" r="14.15" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Libya GDP: 1.066, Happiness Score: 5.597, Stability: 46/100</title>
+</circle>
+<circle cx="490.83" cy="280.66" r="12.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Russia GDP: 1.197, Happiness Score: 5.799, Stability: 36/100</title>
+</circle>
+<circle cx="350.90" cy="292.63" r="7.46" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Jamaica GDP: 0.856, Happiness Score: 5.662, Stability: 16/100</title>
+</circle>
+<circle cx="522.72" cy="286.42" r="8.86" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Cyprus GDP: 1.275, Happiness Score: 5.733, Stability: 22/100</title>
+</circle>
+<circle cx="415.31" cy="292.14" r="5.27" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Algeria GDP: 1.013, Happiness Score: 5.668, Stability: 6/100</title>
+</circle>
+<circle cx="360.10" cy="297.52" r="6.51" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kosovo GDP: 0.878, Happiness Score: 5.606, Stability: 11/100</title>
+</circle>
+<circle cx="429.47" cy="299.63" r="8.32" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Turkmenistan GDP: 1.047, Happiness Score: 5.582, Stability: 20/100</title>
+</circle>
+<circle cx="455.16" cy="288.72" r="9.27" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mauritius GDP: 1.110, Happiness Score: 5.707, Stability: 24/100</title>
+</circle>
+<circle cx="507.52" cy="294.75" r="9.15" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Estonia GDP: 1.238, Happiness Score: 5.638, Stability: 23/100</title>
+</circle>
+<circle cx="377.60" cy="328.57" r="12.39" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Indonesia GDP: 0.921, Happiness Score: 5.252, Stability: 38/100</title>
+</circle>
+<circle cx="296.60" cy="337.11" r="11.96" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Vietnam GDP: 0.723, Happiness Score: 5.155, Stability: 36/100</title>
+</circle>
+<circle cx="471.92" cy="314.25" r="16.67" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Turkey GDP: 1.151, Happiness Score: 5.415, Stability: 58/100</title>
+</circle>
+<circle cx="222.38" cy="335.47" r="12.67" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kyrgyzstan GDP: 0.542, Happiness Score: 5.173, Stability: 39/100</title>
+</circle>
+<circle cx="293.17" cy="339.50" r="9.90" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Nigeria GDP: 0.715, Happiness Score: 5.127, Stability: 27/100</title>
+</circle>
+<circle cx="337.64" cy="339.73" r="13.93" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bhutan GDP: 0.824, Happiness Score: 5.125, Stability: 45/100</title>
+</circle>
+<circle cx="440.19" cy="330.57" r="22.62" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Azerbaijan GDP: 1.074, Happiness Score: 5.229, Stability: 85/100</title>
+</circle>
+<circle cx="273.84" cy="320.51" r="8.24" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Pakistan GDP: 0.668, Happiness Score: 5.344, Stability: 19/100</title>
+</circle>
+<circle cx="373.00" cy="334.92" r="9.64" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Jordan GDP: 0.910, Happiness Score: 5.180, Stability: 26/100</title>
+</circle>
+<circle cx="429.83" cy="325.07" r="10.60" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Montenegro GDP: 1.048, Happiness Score: 5.292, Stability: 30/100</title>
+</circle>
+<circle cx="411.40" cy="331.47" r="19.60" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>China GDP: 1.003, Happiness Score: 5.219, Stability: 71/100</title>
+</circle>
+<circle cx="234.42" cy="387.10" r="5.75" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Zambia GDP: 0.572, Happiness Score: 4.584, Stability: 8/100</title>
+</circle>
+<circle cx="468.12" cy="289.44" r="5.87" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Romania GDP: 1.142, Happiness Score: 5.698, Stability: 8/100</title>
+</circle>
+<circle cx="410.26" cy="320.93" r="8.84" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Serbia GDP: 1.001, Happiness Score: 5.339, Stability: 22/100</title>
+</circle>
+<circle cx="505.13" cy="323.96" r="7.50" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Portugal GDP: 1.232, Happiness Score: 5.305, Stability: 16/100</title>
+</circle>
+<circle cx="485.99" cy="291.39" r="6.05" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Latvia GDP: 1.185, Happiness Score: 5.676, Stability: 9/100</title>
+</circle>
+<circle cx="324.49" cy="316.70" r="8.16" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Philippines GDP: 0.791, Happiness Score: 5.387, Stability: 19/100</title>
+</circle>
+<circle cx="330.75" cy="335.57" r="13.98" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Morocco GDP: 0.807, Happiness Score: 5.172, Stability: 45/100</title>
+</circle>
+<circle cx="384.84" cy="375.86" r="10.68" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Albania GDP: 0.939, Happiness Score: 4.713, Stability: 30/100</title>
+</circle>
+<circle cx="377.89" cy="336.48" r="10.20" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bosnia and Herzegovina GDP: 0.922, Happiness Score: 5.162, Stability: 28/100</title>
+</circle>
+<circle cx="409.97" cy="333.19" r="8.58" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Dominican Republic GDP: 1.000, Happiness Score: 5.199, Stability: 21/100</title>
+</circle>
+<circle cx="385.89" cy="348.11" r="9.52" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mongolia GDP: 0.941, Happiness Score: 5.029, Stability: 25/100</title>
+</circle>
+<circle cx="494.25" cy="337.31" r="8.51" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Greece GDP: 1.205, Happiness Score: 5.152, Stability: 20/100</title>
+</circle>
+<circle cx="424.38" cy="337.55" r="8.86" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Lebanon GDP: 1.035, Happiness Score: 5.150, Stability: 22/100</title>
+</circle>
+<circle cx="493.67" cy="321.79" r="5.84" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Hungary GDP: 1.204, Happiness Score: 5.329, Stability: 8/100</title>
+</circle>
+<circle cx="269.14" cy="329.56" r="5.38" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Honduras GDP: 0.656, Happiness Score: 5.241, Stability: 6/100</title>
+</circle>
+<circle cx="194.38" cy="342.09" r="7.42" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Tajikistan GDP: 0.474, Happiness Score: 5.098, Stability: 16/100</title>
+</circle>
+<circle cx="384.30" cy="374.48" r="8.08" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Tunisia GDP: 0.937, Happiness Score: 4.728, Stability: 19/100</title>
+</circle>
+<circle cx="269.30" cy="373.76" r="23.64" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Palestinian Territories GDP: 0.657, Happiness Score: 4.737, Stability: 89/100</title>
+</circle>
+<circle cx="214.84" cy="387.47" r="13.77" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bangladesh GDP: 0.524, Happiness Score: 4.580, Stability: 44/100</title>
+</circle>
+<circle cx="446.26" cy="377.91" r="14.24" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Iran GDP: 1.088, Happiness Score: 4.689, Stability: 47/100</title>
+</circle>
+<circle cx="342.73" cy="411.40" r="7.72" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ukraine GDP: 0.836, Happiness Score: 4.307, Stability: 17/100</title>
+</circle>
+<circle cx="427.71" cy="392.01" r="13.85" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Iraq GDP: 1.043, Happiness Score: 4.528, Stability: 45/100</title>
+</circle>
+<circle cx="401.75" cy="379.14" r="11.08" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>South Africa GDP: 0.980, Happiness Score: 4.675, Stability: 32/100</title>
+</circle>
+<circle cx="249.84" cy="391.31" r="6.18" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ghana GDP: 0.609, Happiness Score: 4.536, Stability: 10/100</title>
+</circle>
+<circle cx="141.06" cy="437.75" r="5.71" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Zimbabwe GDP: 0.344, Happiness Score: 4.007, Stability: 8/100</title>
+</circle>
+<circle cx="36.60" cy="452.43" r="5.35" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Liberia GDP: 0.089, Happiness Score: 3.839, Stability: 6/100</title>
+</circle>
+<circle cx="299.59" cy="412.23" r="8.40" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>India GDP: 0.731, Happiness Score: 4.298, Stability: 20/100</title>
+</circle>
+<circle cx="132.37" cy="450.12" r="5.62" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Haiti GDP: 0.323, Happiness Score: 3.866, Stability: 7/100</title>
+</circle>
+<circle cx="25.56" cy="407.97" r="12.39" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Congo (Kinshasa) GDP: 0.062, Happiness Score: 4.346, Stability: 38/100</title>
+</circle>
+<circle cx="176.88" cy="367.11" r="9.34" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Nepal GDP: 0.431, Happiness Score: 4.812, Stability: 24/100</title>
+</circle>
+<circle cx="120.28" cy="401.23" r="13.65" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ethiopia GDP: 0.293, Happiness Score: 4.423, Stability: 44/100</title>
+</circle>
+<circle cx="130.18" cy="389.31" r="11.66" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Sierra Leone GDP: 0.318, Happiness Score: 4.559, Stability: 35/100</title>
+</circle>
+<circle cx="233.16" cy="407.21" r="12.55" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mauritania GDP: 0.569, Happiness Score: 4.355, Stability: 39/100</title>
+</circle>
+<circle cx="201.13" cy="398.94" r="15.79" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Kenya GDP: 0.491, Happiness Score: 4.449, Stability: 54/100</title>
+</circle>
+<circle cx="344.04" cy="403.86" r="14.19" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Armenia GDP: 0.839, Happiness Score: 4.393, Stability: 46/100</title>
+</circle>
+<circle cx="431.97" cy="453.24" r="6.27" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Botswana GDP: 1.054, Happiness Score: 3.830, Stability: 10/100</title>
+</circle>
+<circle cx="194.45" cy="404.76" r="13.91" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Myanmar GDP: 0.474, Happiness Score: 4.383, Stability: 45/100</title>
+</circle>
+<circle cx="350.09" cy="408.63" r="13.24" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Georgia GDP: 0.854, Happiness Score: 4.339, Stability: 42/100</title>
+</circle>
+<circle cx="58.51" cy="448.59" r="5.90" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Malawi GDP: 0.143, Happiness Score: 3.883, Stability: 9/100</title>
+</circle>
+<circle cx="384.19" cy="403.92" r="16.00" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Sri Lanka GDP: 0.937, Happiness Score: 4.393, Stability: 55/100</title>
+</circle>
+<circle cx="212.85" cy="377.33" r="6.36" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Cameroon GDP: 0.519, Happiness Score: 4.696, Stability: 11/100</title>
+</circle>
+<circle cx="445.48" cy="384.10" r="5.84" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Bulgaria GDP: 1.087, Happiness Score: 4.619, Stability: 8/100</title>
+</circle>
+<circle cx="379.12" cy="405.44" r="7.93" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Egypt GDP: 0.925, Happiness Score: 4.375, Stability: 18/100</title>
+</circle>
+<circle cx="200.62" cy="471.14" r="6.77" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Yemen GDP: 0.489, Happiness Score: 3.626, Stability: 13/100</title>
+</circle>
+<circle cx="148.00" cy="419.13" r="8.75" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Mali GDP: 0.361, Happiness Score: 4.219, Stability: 22/100</title>
+</circle>
+<circle cx="296.32" cy="405.25" r="6.49" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Congo (Brazzaville) GDP: 0.723, Happiness Score: 4.377, Stability: 11/100</title>
+</circle>
+<circle cx="130.68" cy="436.56" r="9.05" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Uganda GDP: 0.319, Happiness Score: 4.020, Stability: 23/100</title>
+</circle>
+<circle cx="177.65" cy="403.79" r="6.36" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Senegal GDP: 0.433, Happiness Score: 4.394, Stability: 11/100</title>
+</circle>
+<circle cx="451.82" cy="402.58" r="5.74" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Gabon GDP: 1.102, Happiness Score: 4.408, Stability: 8/100</title>
+</circle>
+<circle cx="51.91" cy="429.16" r="6.44" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Niger GDP: 0.127, Happiness Score: 4.105, Stability: 11/100</title>
+</circle>
+<circle cx="224.78" cy="420.33" r="5.98" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Cambodia GDP: 0.548, Happiness Score: 4.205, Stability: 9/100</title>
+</circle>
+<circle cx="180.31" cy="485.15" r="7.64" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Tanzania GDP: 0.440, Happiness Score: 3.466, Stability: 17/100</title>
+</circle>
+<circle cx="109.03" cy="460.65" r="12.51" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Madagascar GDP: 0.266, Happiness Score: 3.745, Stability: 39/100</title>
+</circle>
+<circle cx="156.63" cy="438.04" r="6.57" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Chad GDP: 0.382, Happiness Score: 4.003, Stability: 12/100</title>
+</circle>
+<circle cx="112.08" cy="451.17" r="5.58" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Guinea GDP: 0.273, Happiness Score: 3.854, Stability: 7/100</title>
+</circle>
+<circle cx="224.14" cy="414.38" r="4.95" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Ivory Coast GDP: 0.547, Happiness Score: 4.273, Stability: 4/100</title>
+</circle>
+<circle cx="129.01" cy="431.86" r="5.49" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Burkina Faso GDP: 0.315, Happiness Score: 4.074, Stability: 7/100</title>
+</circle>
+<circle cx="146.42" cy="481.04" r="7.83" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Afghanistan GDP: 0.357, Happiness Score: 3.513, Stability: 17/100</title>
+</circle>
+<circle cx="132.04" cy="487.55" r="17.07" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Rwanda GDP: 0.322, Happiness Score: 3.439, Stability: 59/100</title>
+</circle>
+<circle cx="154.47" cy="447.01" r="4.59" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Benin GDP: 0.377, Happiness Score: 3.901, Stability: 3/100</title>
+</circle>
+<circle cx="286.63" cy="500.38" r="7.81" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Syria GDP: 0.699, Happiness Score: 3.292, Stability: 17/100</title>
+</circle>
+<circle cx="25.60" cy="519.07" r="5.78" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Burundi GDP: 0.062, Happiness Score: 3.079, Stability: 8/100</title>
+</circle>
+<circle cx="109.01" cy="478.29" r="5.02" fill="#4A4A4A" fill-opacity="0.36" stroke="#FFFBEA" stroke-opacity="0.8" stroke-width="1">
+  <title>Togo GDP: 0.266, Happiness Score: 3.544, Stability: 5/100</title>
+</circle>
+  <text x="650.69" y="154.54" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Iceland</text>
+<text x="576.11" y="124.89" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">New Zealand</text>
+<text x="599.91" y="183.22" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Belgium</text>
+<text x="557.20" y="217.04" text-anchor="end" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Saudi Arabia</text>
+<text x="237.09" y="449.38" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Ivory Coast</text>
+<text x="167.06" y="460.01" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Benin</text>
+<text x="122.03" y="501.29" text-anchor="start" fill="#2C7BE5" font-size="16" font-weight="700" font-family="Inter, Arial, sans-serif" paint-order="stroke" stroke="#FFFBEA" stroke-width="4" stroke-linejoin="round">Togo</text>
+  <text x="205" y="556" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >0.5</text>
+<text x="410" y="556" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >1.0</text>
+<text x="615" y="556" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >1.5</text>
+  <text x="-14" y="531" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >3.0</text>
+<text x="-14" y="443.33333333333337" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >4.0</text>
+<text x="-14" y="355.6666666666667" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >5.0</text>
+<text x="-14" y="268" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >6.0</text>
+<text x="-14" y="180.33333333333337" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >7.0</text>
+<text x="-14" y="92.66666666666663" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >8.0</text>
+<text x="-14" y="5" text-anchor="end" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >9.0</text>
+  <text x="369" y="594" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="650" font-family="Inter, Arial, sans-serif" >GDP per capita</text>
+  <text x="-263" y="-52" text-anchor="middle" fill="#6B6B6B" font-size="16" font-weight="650" font-family="Inter, Arial, sans-serif" transform="rotate(-90)">Happiness score</text>
+  <g transform="translate(12,12)" font-family="Inter, Arial, sans-serif">
+    <text x="0" y="0" text-anchor="start" fill="#6B6B6B" font-size="16" font-weight="650" font-family="Inter, Arial, sans-serif" >Bubble size = stability (more stable = larger)</text>
+    <circle cx="10" cy="34" r="5" fill="none" stroke="#4A4A4A" stroke-opacity="0.7" stroke-width="1.4"/>
+    <circle cx="150" cy="34" r="18" fill="none" stroke="#4A4A4A" stroke-opacity="0.7" stroke-width="1.4"/>
+    <text x="22" y="39" text-anchor="start" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >more variation</text>
+    <text x="174" y="39" text-anchor="start" fill="#6B6B6B" font-size="16" font-weight="400" font-family="Inter, Arial, sans-serif" >more stable</text>
+  </g>
+</g>
+</svg>

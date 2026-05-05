@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Happiness Stability in the World Happiness Report</title>
+    <style>
+      :root {
+        --background: #fffbea;
+        --ink: #262626;
+        --primary: #4a4650;
+        --highlight: #2c7be5;
+        --axis: #6b6b6b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--ink);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        line-height: 1.55;
+      }
+
+      .title-section {
+        display: grid;
+        min-height: 78vh;
+        padding: clamp(40px, 8vw, 110px);
+        place-items: center;
+        text-align: center;
+      }
+
+      .title-inner {
+        max-width: 900px;
+      }
+
+      h1,
+      h2 {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 700;
+        line-height: 1.05;
+      }
+
+      h1 {
+        font-size: clamp(42px, 7vw, 84px);
+      }
+
+      .subtitle {
+        margin: 24px auto 0;
+        max-width: 720px;
+        color: var(--axis);
+        font-size: clamp(18px, 2.2vw, 24px);
+        font-style: italic;
+      }
+
+      .story-section {
+        min-height: 100vh;
+        padding: clamp(36px, 5vw, 72px);
+      }
+
+      .section-grid {
+        display: grid;
+        width: min(1280px, 100%);
+        min-height: calc(100vh - clamp(72px, 10vw, 144px));
+        margin: 0 auto;
+        align-items: center;
+        gap: clamp(28px, 4vw, 64px);
+      }
+
+      .text-left {
+        grid-template-columns: minmax(270px, 0.85fr) minmax(380px, 1.35fr);
+      }
+
+      .chart-left {
+        grid-template-columns: minmax(430px, 1.35fr) minmax(270px, 0.85fr);
+      }
+
+      .three-column {
+        grid-template-columns: minmax(300px, 1fr) minmax(260px, 0.82fr) minmax(
+            300px,
+            1fr
+          );
+      }
+
+      .copy {
+        max-width: 520px;
+      }
+
+      .three-column .copy {
+        max-width: 360px;
+        justify-self: center;
+      }
+
+      h2 {
+        margin-bottom: 22px;
+        font-size: clamp(30px, 4vw, 50px);
+      }
+
+      p {
+        margin: 0;
+        color: var(--primary);
+        font-size: clamp(17px, 1.45vw, 21px);
+      }
+
+      p + p {
+        margin-top: 18px;
+      }
+
+      .chart-frame {
+        margin: 0;
+      }
+
+      .chart-frame img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .chart-frame figcaption {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .final-note {
+        font-style: italic;
+      }
+
+      .source {
+        width: min(1280px, 100%);
+        margin: 0 auto;
+        padding: 0 clamp(36px, 5vw, 72px) 40px;
+        color: var(--axis);
+        font-size: 13px;
+      }
+
+      @media (max-width: 980px) {
+        .section-grid,
+        .text-left,
+        .chart-left,
+        .three-column {
+          grid-template-columns: 1fr;
+        }
+
+        .chart-left .copy {
+          order: -1;
+        }
+
+        .three-column .copy {
+          order: -1;
+          max-width: 680px;
+          justify-self: start;
+        }
+      }
+
+      @media (max-width: 620px) {
+        .story-section {
+          padding: 28px 18px;
+        }
+
+        .title-section {
+          padding: 40px 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="title-section">
+      <div class="title-inner">
+        <h1>Happiness Stability in the World Happiness Report</h1>
+        <p class="subtitle">
+          A closer look at how well-being changes across countries over time
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="story-section" aria-labelledby="section-one-title">
+        <div class="section-grid text-left">
+          <div class="copy">
+            <h2 id="section-one-title">Global happiness appears steady over time</h2>
+            <p>
+              At first glance, global happiness appears to stay stable over
+              time. Across countries, the central tendency changes very little
+              from 2015 to 2019, remaining close to the same level each year.
+              But this stability reflects the average, not the experience of
+              individual countries. Beneath this steady center, there is more
+              variation than it first appears.
+            </p>
+          </div>
+          <figure class="chart-frame">
+            <img
+              src="plots/01-global-happiness-median-by-year.svg"
+              alt="Dot plot of country happiness scores by year from 2015 through 2019, with blue median markers showing little change in the global center."
+            />
+            <figcaption>
+              Global happiness score distributions by year with median markers.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="story-section" aria-labelledby="section-two-title">
+        <div class="section-grid chart-left">
+          <figure class="chart-frame">
+            <img
+              src="plots/02-happiness-change-over-time-bars.svg"
+              alt="Horizontal ranked bar chart showing countries sorted from low to high change in happiness scores, with the most stable and most variable countries highlighted."
+            />
+            <figcaption>
+              Countries ranked by how much happiness scores change over time.
+            </figcaption>
+          </figure>
+          <div class="copy">
+            <h2 id="section-two-title">
+              But some countries have more stable happiness than others
+            </h2>
+            <p>
+              At the country level, the picture looks completely different.
+              When we measure how much happiness scores change over this time
+              period, some countries remain remarkably stable, while others
+              experience much larger swings. Well-being is more consistent in
+              some countries, while in others it appears more sensitive to
+              changing conditions. These differences are not subtle — stability
+              varies widely across countries.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-section" aria-labelledby="section-three-title">
+        <div class="section-grid three-column">
+          <figure class="chart-frame">
+            <img
+              src="plots/03-gdp-happiness-stability-bubble.svg"
+              alt="Bubble chart comparing GDP per capita and happiness score, where larger bubbles represent more stable happiness over time."
+            />
+            <figcaption>
+              Relationship between GDP per capita, happiness, and stability.
+            </figcaption>
+          </figure>
+          <div class="copy">
+            <h2 id="section-three-title">
+              Happiness stability is related to GDP and social support
+            </h2>
+            <p>
+              Across countries, stability is not random. When we compare
+              happiness to economic conditions and social support, clear
+              patterns begin to emerge. Countries with higher GDP and stronger
+              social support tend to show more stable levels of happiness over
+              time, while those with lower levels often experience greater
+              fluctuations.
+            </p>
+            <p class="final-note">
+              In other words, stability is not just about how happy a country is
+              — it’s also about the conditions that help sustain that
+              well-being.
+            </p>
+          </div>
+          <figure class="chart-frame">
+            <img
+              src="plots/04-social-support-happiness-stability-bubble.svg"
+              alt="Bubble chart comparing social support and happiness score, where larger bubbles represent more stable happiness over time."
+            />
+            <figcaption>
+              Relationship between social support, happiness, and stability.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="source">
+      Source: World Happiness Report, 2015–2019.
+    </footer>
+  </body>
+</html>
